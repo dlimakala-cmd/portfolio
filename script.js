@@ -1,20 +1,28 @@
-
 document.addEventListener("DOMContentLoaded", () => {
-  const copyEmailBtn = document.querySelector("[data-copy-email]");
+  const copyBtn = document.querySelector("[data-copy-email]");
+  if (!copyBtn) return;
 
-  if (copyEmailBtn && navigator.clipboard) {
-    copyEmailBtn.addEventListener("click", async () => {
-      const email = copyEmailBtn.getAttribute("data-copy-email");
-      if (!email) return;
+  copyBtn.addEventListener("click", async () => {
+    const email = copyBtn.getAttribute("data-copy-email");
+    if (!email) return;
 
-      try {
-        await navigator.clipboard.writeText(email);
-        const oldLabel = copyEmailBtn.textContent;
-        copyEmailBtn.textContent = "Copied!";
-        setTimeout(() => {
-          copyEmailBtn.textContent = oldLabel;
-        }, 1800);
-      } catch () {}
-    });
-  }
+    const oldText = copyBtn.textContent;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      copyBtn.textContent = "Copied!";
+    } catch (err) {
+      const tempInput = document.createElement("textarea");
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand("copy");
+      document.body.removeChild(tempInput);
+      copyBtn.textContent = "Copied!";
+    }
+
+    setTimeout(() => {
+      copyBtn.textContent = oldText;
+    }, 1800);
+  });
 });
