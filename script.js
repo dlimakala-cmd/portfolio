@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
 const backToTopBtn = document.querySelector("[data-back-to-top]");
 if (backToTopBtn) {
   window.addEventListener("scroll", () => {
-    if (window.scrollY > 300) {
+    if (window.scrollY > 50) {
       backToTopBtn.classList.add("is-visible");
     } else {
       backToTopBtn.classList.remove("is-visible");
