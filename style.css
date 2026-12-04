@@ -228,3 +228,29 @@ h2 {
   border: 1px solid var(--border);
   margin-bottom: 0.6rem;
 }
+[data-copy-email] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #1f2937;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, border-color 0.2s ease;
+}
+
+[data-copy-email]:hover {
+  background-color: #374151;
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+[data-copy-email]:active {
+  transform: translateY(0);
+}
