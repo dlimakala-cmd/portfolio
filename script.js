@@ -40,3 +40,9 @@ if (backToTopBtn) {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 }
+window.addEventListener("scroll", () => {
+  const img = document.querySelector(".hero-image img");
+  if (!img) return;
+  const offset = Math.min(window.scrollY * 0.15, 60);
+  img.style.transform = translateY(${offset}px);
+});
