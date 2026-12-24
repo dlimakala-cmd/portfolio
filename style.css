@@ -455,3 +455,77 @@ h2 {
     transparent 6px 11px
   ); /* شكل حلقات سلسلة خفيفة */
 }
+
+body,
+main,
+section,
+.hero,
+.hero-sticky-wrap {
+  overflow: visible !important;
+}
+
+.hero,
+.hero-sticky-wrap {
+  display: grid;
+  align-items: start;
+}
+
+/* الحاوية ديال الصورة معلقة بالسلسلة وكتهبط مع السكرول */
+.hero-media {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+}
+
+/* السلسلة / الخيط اللي كيهبط من الفوق */
+.hero-media::before {
+  content: "";
+  display: block;
+  width: 2px;
+  height: 80px; /* طول السلسلة - تقدري تكبريه أو تصغريه */
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.7) 0 6px,
+    transparent 6px 11px
+  );
+}
+
+/* حلقة صغيرة فين كتتعلق السلسلة بالصورة */
+.hero-media::after {
+  content: "";
+  position: absolute;
+  top: 76px; /* خاصها تكون قريبة من طول السلسلة (height - 4px) */
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  background: transparent;
+}
+
+/* تزيين الصورة بلا إطار أبيض قاصح */
+.hero-photo,
+.hero-media img {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55);
+}
+
+/* في الهواتف الصغيرة يرجع عادي */
+@media (max-width: 820px) {
+  .hero-media {
+    position: static;
+  }
+  .hero-media::before,
+  .hero-media::after {
+    display: none;
+  }
+}
