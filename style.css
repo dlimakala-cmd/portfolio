@@ -591,3 +591,47 @@ section,
     100% { transform: rotate(1.5deg); }
   }
 }
+/* 1) الهبوط مع السكرول بلا مشاكل */
+.hero-media {
+  position: sticky !important;
+  top: 72px !important;
+  overflow: visible !important;
+  z-index: 20 !important;
+}
+
+/* 2) السلسلة + التمايل */
+.hero-media .chain-swing,
+.hero-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-media::before {
+  content: "" !important;
+  display: block !important;
+  position: relative !important;
+  width: 4px !important;
+  height: 75px !important;
+  margin: 0 auto 6px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: repeating-linear-gradient(
+    to bottom,
+    #ffffff 0 8px,
+    transparent 8px 13px
+  ) !important;
+}
+
+.hero-media img,
+.hero-photo {
+  position: relative !important;
+  transform-origin: top center !important;
+  animation: kala-swing 3.4s ease-in-out infinite !important;
+}
+
+@keyframes kala-swing {
+  0%   { transform: rotate(2.5deg); }
+  50%  { transform: rotate(-2.5deg); }
+  100% { transform: rotate(2.5deg); }
+}
