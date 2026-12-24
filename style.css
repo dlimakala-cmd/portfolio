@@ -635,3 +635,22 @@ section,
   50%  { transform: rotate(-2.5deg); }
   100% { transform: rotate(2.5deg); }
 }
+.hero-media {
+  position: sticky !important;
+  top: 72px !important;
+  display: flex;
+  flex-direction: column;
+  items: center;
+  overflow: visible !important;
+  z-index: 50 !important;
+}
+
+.hero-media::before {
+  content: "" !important;
+  display: block !important;
+  width: 3px !important;
+  height: 85px !important;
+  margin-bottom: 4px !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8) !important;
+}
