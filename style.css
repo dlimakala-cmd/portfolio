@@ -890,3 +890,11 @@ body {
   color: #f3e6dc !important;
 }
 
+.hero {
+  background-color: #6f869c !important;
+}
+
+.hero-video {
+  object-fit: contain !important;
+  object-position: center center !important;
+}
