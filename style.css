@@ -908,3 +908,7 @@ body {
   border-radius: 16px !important;
   z-index: 2 !important;
 }
+.hero-video {
+  transform: scale(1.12) !important;
+  transform-origin: center 25% !important;
+}
