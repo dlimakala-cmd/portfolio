@@ -788,11 +788,6 @@ body {
     font-size: 0.82rem;
   }
 }
-.hero-video {
-  object-fit: contain;
-  object-position: center 20%;
-  transform: translate(-50%, -50%);
-}
 .navbar {
   position: fixed;
   top: 20px;
