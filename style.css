@@ -834,16 +834,13 @@ body {
 }
 
 .hero {
-  justify-content: center !important;
-  gap: clamp(16px, 2.5vw, 36px) !important;
-  padding-left: clamp(24px, 4vw, 60px) !important;
+  justify-content: space-between !important;
+  padding-left: clamp(32px, 6vw, 90px) !important;
 }
 
 .hero-side-brand {
-  flex: 0 0 auto !important;
+  margin-right: auto !important;
   margin-left: 0 !important;
-  padding-right: 0 !important;
-  transform: none !important;
 }
 
 .hero-video {
