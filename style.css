@@ -838,21 +838,6 @@ body {
   height: 100vh !important;
   overflow: hidden !important;
 }
-
-.hero-video {
-  position: absolute !important;
-  inset: 0 !important;
-  top: 0 !important;
-  left: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
-  min-width: 100% !important;
-  min-height: 100% !important;
-  object-fit: cover !important;
-  object-position: center 25% !important;
-  transform: none !important;
-  z-index: 1 !important;
-}
 .hero {
   display: flex !important;
   align-items: center !important;
@@ -889,10 +874,6 @@ body {
   background-color: #6f869c !important;
 }
 
-.hero-video {
-  object-fit: contain !important;
-  object-position: center center !important;
-}
 .hero {
   display: flex !important;
   align-items: center !important;
