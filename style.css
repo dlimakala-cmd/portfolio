@@ -837,3 +837,24 @@ body {
   text-decoration: none;
   white-space: nowrap;
 }
+.hero {
+  position: relative !important;
+  width: 100% !important;
+  height: 100vh !important;
+  overflow: hidden !important;
+}
+
+.hero-video {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 100% !important;
+  min-height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  transform: none !important;
+  z-index: 1 !important;
+}
