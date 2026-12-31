@@ -46,3 +46,25 @@ window.addEventListener("scroll", () => {
   const offset = Math.min(window.scrollY * 0.15, 60);
   img.style.transform = translateY(${offset}px);
 });
+document.addEventListener("DOMContentLoaded", () => {
+  const heroContent = document.querySelector(".hero-content");
+  const heroVideo = document.getElementById("heroVideo");
+
+  if (heroContent) {
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        heroContent.classList.add("visible");
+      }, 150);
+    });
+  }
+
+  if (heroVideo) {
+    heroVideo.muted = true;
+    const playPromise = heroVideo.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(() => {
+        // يبقى poster ظاهراً إذا منع المتصفح التشغيل التلقائي
+      });
+    }
+  }
+});
