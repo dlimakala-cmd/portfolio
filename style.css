@@ -907,24 +907,3 @@ body {
   transform: scale(1.12) !important;
   transform-origin: center 25% !important;
 }
-.hero {
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: flex-start !important;
-  padding: 96px 24px 24px 32px !important;
-  gap: 24px !important;
-}
-
-.hero-side-brand {
-  flex: 1 1 0 !important;
-  margin: 0 !important;
-  padding-left: 0 !important;
-  text-align: left !important;
-  transform: none !important;
-}
-
-.hero-video {
-  flex: 0 0 min(56vw, 760px) !important;
-  margin-left: auto !important;
-}
