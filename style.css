@@ -898,3 +898,33 @@ body {
   object-fit: contain !important;
   object-position: center center !important;
 }
+.hero {
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between !important;
+  gap: 32px !important;
+  padding: 120px clamp(24px, 4vw, 56px) 32px clamp(24px, 5vw, 72px) !important;
+}
+
+.hero-side-brand {
+  align-self: center !important;
+  flex-shrink: 0 !important;
+}
+
+.hero-video {
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important;
+  left: auto !important;
+  width: min(54vw, 740px) !important;
+  height: min(72vh, 610px) !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin-left: auto !important;
+  margin-top: 28px !important;
+  border-radius: 18px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+  z-index: 2 !important;
+}
